@@ -4,5 +4,7 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .env
-data/
+ml-latest-small/
+processed/
+cache/
 artifacts/
